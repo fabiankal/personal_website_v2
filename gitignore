@@ -1,0 +1,63 @@
+# ── Quarto ──────────────────────────────────────────────
+/.quarto/
+*_files/
+*_cache/
+
+# ── Personal notes (see _notes/ convention) ──────────────
+_notes/
+NOTES.md
+TODO.md
+
+# ── R ────────────────────────────────────────────────────
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# ── Data files ───────────────────────────────────────────
+
+# Tabular
+**/*.csv
+**/*.tsv
+**/*.xlsx
+**/*.xls
+**/*.ods
+**/*.dta
+**/*.sav
+**/*.sas7bdat
+**/*.por
+**/*.xpt
+
+# R data
+**/*.rds
+**/*.RData
+**/*.rda
+**/*.rdb
+**/*.rdx
+
+# Other statistical formats
+**/*.mat
+**/*.feather
+**/*.parquet
+**/*.arrow
+**/*.hdf5
+**/*.h5
+
+# Databases
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+
+# Archives (often contain data)
+**/*.zip
+**/*.tar
+**/*.tar.gz
+**/*.gz
+**/*.7z
+**/*.rar
+
+# ── OS cruft ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini

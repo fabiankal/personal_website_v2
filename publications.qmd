@@ -4,8 +4,6 @@ title: "Publications"
 
 ## Work in Progress
 
-- Fabian Kalleitner, Jule Adriaans, Ole Brüggemann, Cristóbal Moya and Sandra Bohmann. Agreeing in Principle, Disagreeing on Policy: How Beliefs About the Gender Pay Gap Shape Fairness Concerns and Policy Preferences.
-
 - Fabian Kalleitner, Laila Schmitt, Monika Mühlböck, and Bernhard Kittel. Individuals' perceived impact of COVID-19 on inequality and its consequences for redistributive tax preferences.
 
 - Fabian Kalleitner, Cristóbal Moya, and Stefan Liebig. From Mixed Findings to Precise Estimates: The Effect of Retirement on Life Satisfaction.
@@ -20,11 +18,13 @@ title: "Publications"
 
 ## Working Papers
 
-- Sandra Bohmann and Fabian Kalleitner. Subjective Inequity Aversion: Unfair Inequality, Subjective Well-Being, and Preferences for Redistribution. [[Working Paper]](https://doi.org/10.31235/osf.io/g8arw).
-
 - Licia Bobzien, Fabian Kalleitner, and Lukas Schlogl. Technology, Migrants or Offshoring: How the Perceived Source of Labour-Market Risks Shapes Policy Demands. [[Working Paper]](https://syncandshare.lrz.de/getlink/fiSDjedgHfKiCtzika2QWf/lmrisks_full_manuscript.pdf).
 
+- Fabian Kalleitner, Jule Adriaans, Ole Brüggemann, Cristóbal Moya and Sandra Bohmann. Agreeing in Principle, Disagreeing on Policy: How Beliefs About the Gender Pay Gap Shape Fairness Concerns and Policy Preferences. (Working paper available on request.)
+
 ## Refereed Journal Publications
+
+- Sandra Bohmann and Fabian Kalleitner. 2026. [Subjective Inequity Aversion: How Perceived Unfair Inequality Affects Subjective Well-Being](https://link.springer.com/10.1007/s10902-026-01053-z). **Journal of Happiness Studies**, 27(6), 89.
 
 - Fabian Kalleitner and Licia Bobzien. How Much Is My Home Worth? Subjective Housing Wealth and Life Satisfaction in Germany. Part of the Special Issue "Perceptions of Wealth Inequality" in **Historical Social Research**. Forthcoming. [[Accepted manuscript]](https://syncandshare.lrz.de/getlink/fiJZ3rEvVrf5k8XRzQoajh/subjwealth_accepted_manuscript.pdf)
 
