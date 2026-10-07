@@ -2,7 +2,12 @@
 title: "Teaching"
 ---
 
+
 ### 2026
+- **Winter Semester**  
+  - *Research Designs*, MA-level, LMU Munich [[Syllabus]](assets/syllabi/2025_WiSe_Research_Designs.pdf)
+  - *Sociology of Labor Markets: Theories and Empirical Studies in Labour Market Research*, Lecture, BA-level, LMU Munich [[Syllabus]](assets/syllabi/2025_WiSe_Justice_Theories.pdf)
+
 - **Summer Semester**  
   - *Sociology of Labor Markets*, BA-level, LMU Munich [[Syllabus]](assets/syllabi/2026_SoSe_Labor_Markets.pdf)
 

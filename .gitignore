@@ -1,2 +1,12 @@
 /.quarto/
+/CVs/
 **/*.quarto_ipynb
+
+# Claude Code
+.claude/
+**/.claude/
+CLAUDE.md
+**/CLAUDE.md
+CLAUDE.local.md
+**/CLAUDE.local.md
+.mcp.json
