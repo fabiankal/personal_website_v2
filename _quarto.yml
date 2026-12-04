@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - assets/CV_Fabian_Kalleitner_eng.pdf
 
 website:
   title: "Fabian Kalleitner"
@@ -20,7 +22,7 @@ website:
       - href: tools.qmd
         text: Practical Tools
       - text: CV
-        href: https://syncandshare.lrz.de/dl/fi8HMRufYxqLvPfidtaNit/CV_Fabian_Kalleitner_eng.pdf?inline&skipCounter=true
+        href: assets/CV_Fabian_Kalleitner_eng.pdf
     tools:
       - icon: github
         href: https://github.com/fabiankal

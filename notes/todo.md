@@ -8,3 +8,8 @@ Whenever you want to update the live site:
 5) git add .
 6) git commit -m ""
 7) git push
+
+
+Whenever you want to save the status of the whole website:
+
+Normal github workflow in the main folder

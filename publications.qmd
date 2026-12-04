@@ -10,25 +10,25 @@ title: "Publications"
 
 - Fabian Kalleitner. Perceived Tax Burdens and Just Tax Progressivity.
 
+- Fabian Kalleitner and Licia Bobzien. Who Benefits from Rising House Prices? Relative Deprivation and Unrealized Housing Wealth.
+
 ## Working Papers
 
 - Fabian Kalleitner, Jule Adriaans, Ole Brüggemann, Cristóbal Moya, and Sandra Bohmann. 2026. [Agreeing in Principle, Disagreeing on Policy: How Beliefs About the Gender Pay Gap Shape Fairness Concerns and Policy Preferences](https://doi.org/10.48787/kops/352-2-lmerf77h8wgv6). **Working Paper Series of the Cluster of Excellence "The Politics of Inequality"**, No. 53. [[Prereg 1](https://osf.io/r7g32/overview?view_only=d61da07da60a488e86d610145e1fead5){.prereg} [Prereg 2](https://osf.io/mrq9t/overview?view_only=bc94b383eea14e59b7be4b1e0d2d5073){.prereg}]{.pub-links}
 
 - Fabian Kalleitner, Filippo Andrei, and Bernhard Kittel. The Politics of Fiscal Adjustment: Public Support for Tax and Welfare Reform in Austria. (Working paper available on request.)
 
-- Nikita Kvir, Fabian Kalleitner, and Dimitri Prandner. The Decline of the Austrian Middle Class and the Rise of Far-Right Populism. (Working paper available on request.)
-
 ## Refereed Journal Publications
 
-- Bobzien, Licia, Fabian Kalleitner, and Lukas Schlogl. 2026. [Technology, Migrants or Offshoring: How the Perceived Source of Labour-Market Risks Shapes Policy Demands](https://doi.org/10.1177/09589287261491123). **Journal of European Social Policy**, Online First. [[Preprint](https://syncandshare.lrz.de/getlink/fiSDjedgHfKiCtzika2QWf/lmrisks_full_manuscript.pdf){.preprint} [Code](https://doi.org/10.17605/OSF.IO/ZDNPS){.code} [Data](https://doi.org/10.11587/28KQNS){.data}]{.pub-links}
+- Nikita Kvir, Fabian Kalleitner, and Dimitri Prandner. 2026. [Who Feels Left Behind? Subgroup-Specific Status Declines and the Rise of Far-Right Populism in Austria](https://doi.org/10.1177/02685809261512906). **International Sociology**, Online First.
 
-<!--
-- Armando Holzknecht, Rene Schwaiger, ..., Fabian Kalleitner, ..., et al. [Fifty-five Crowd-Sourced Designs Assessing Carbon Pricing Support in the U.S](https://doi.org). **Nature Human Behaviour**.
--->
+- Armando Holzknecht, Rene Schwaiger, ..., Fabian Kalleitner, ..., et al. 2026. [Fifty-five Crowdsourced Designs Assessing Carbon Pricing Support in the USA](https://doi.org/10.1038/s41562-026-02629-8). **Nature Human Behaviour**, Online First.
+
+- Fabian Kalleitner and Licia Bobzien. 2026. [How Much Is Home Worth? Subjective Housing Wealth and Life Satisfaction in Germany](https://doi.org/10.12759/HSR.51.2026.37). Part of the Special Issue "Perceptions of Wealth Inequality" in **Historical Social Research**, 51(3/4), 232–254. [[Full PDF](assets/papers/Kalleitner_Bobzien_2026_HSR.pdf){.preprint} [Code](https://doi.org/10.17605/OSF.IO/XPAZU){.code} [Data](https://doi.org/10.5684/soep.core.v38eu){.data}]{.pub-links}
+
+- Bobzien, Licia, Fabian Kalleitner, and Lukas Schlogl. 2026. [Technology, Migrants or Offshoring: How the Perceived Source of Labour-Market Risks Shapes Policy Demands](https://doi.org/10.1177/09589287261491123). **Journal of European Social Policy**, Online First. [[Preprint](assets/papers/Bobzien_Kalleitner_Schlogl_2026_JESP_preprint.pdf){.preprint} [Code](https://doi.org/10.17605/OSF.IO/ZDNPS){.code} [Data](https://doi.org/10.11587/28KQNS){.data}]{.pub-links}
 
 - Sandra Bohmann and Fabian Kalleitner. 2026. [Subjective Inequity Aversion: How Perceived Unfair Inequality Affects Subjective Well-Being](https://link.springer.com/10.1007/s10902-026-01053-z). **Journal of Happiness Studies**, 27(6), 89. [[Code](https://doi.org/10.17605/OSF.IO/YMERK){.code} [Data (ESS)](https://doi.org/10.21338/ess9e03_2){.data} [Data (SOEP)](https://doi.org/10.5684/soep.core.v40.1eu){.data}]{.pub-links}
-
-- Fabian Kalleitner and Licia Bobzien. How Much Is My Home Worth? Subjective Housing Wealth and Life Satisfaction in Germany. Part of the Special Issue "Perceptions of Wealth Inequality" in **Historical Social Research**. Forthcoming. [[Accepted manuscript](https://syncandshare.lrz.de/getlink/fiJZ3rEvVrf5k8XRzQoajh/subjwealth_accepted_manuscript.pdf){.preprint} [Code](https://doi.org/10.17605/OSF.IO/XPAZU){.code} [Data](https://doi.org/10.5684/soep.core.v38eu){.data}]{.pub-links}
 
 - Licia Bobzien, Roland Verwiebe, and Fabian Kalleitner. 2025. [Visualizing Age-Specific Digital Platform Usage in Germany](https://journals.sagepub.com/doi/10.1177/23780231251319360). **Socius: Sociological Research for a Dynamic World**, 11. [[Code](https://doi.org/10.17605/OSF.IO/6R48B){.code} [Data](http://companion-is.soep.de){.data}]{.pub-links}
 
